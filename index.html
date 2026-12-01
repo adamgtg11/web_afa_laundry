@@ -62,6 +62,7 @@
 <main id="main">
   <!-- ================= HERO ================= -->
   <section class="hero" id="home">
+    <div class="hero-bg-photo" style="background-image:url('depanoutlet.png');"></div>
     <div class="container">
       <div class="hero-grid">
         <div class="hero-copy reveal">
@@ -95,24 +96,37 @@
         <p>Dokumentasi outlet, proses pencucian, dan hasil akhir cucian pelanggan AFA Laundry.</p>
       </div>
       <div class="gallery-grid reveal-stagger" id="galleryGrid">
-        <button class="gallery-item" data-full="assets/gallery-1.jpg" style="grid-area:g1;">
-          <img src="assets/gallery-1.jpg" alt="Outlet AFA Laundry" loading="lazy">
+        <button class="gallery-item" data-full="assets/gallery-1.jpg">
+          <img src="outlet.png" alt="Outlet AFA Laundry" loading="lazy">
           <span class="gallery-caption">Outlet Kami</span>
         </button>
-        <button class="gallery-item" data-full="assets/gallery-2.jpg" style="grid-area:g2;">
-          <img src="assets/gallery-2.jpg" alt="Proses pencucian pakaian" loading="lazy">
+        <div class="gallery-item gallery-collage">
+          <div class="collage-grid">
+            <button class="collage-photo" data-full="assets/gallery-2.jpg">
+              <img src="pencuciankarpet.png" alt="Proses pencucian pakaian - tahap 1" loading="lazy">
+            </button>
+            <button class="collage-photo" data-full="assets/gallery-2b.jpg">
+              <img src="pencucianhelm.png" alt="Proses pencucian pakaian - tahap 2" loading="lazy">
+            </button>
+            <button class="collage-photo" data-full="assets/gallery-2c.jpg">
+              <img src="pencuciansepatu.png" alt="Proses pencucian pakaian - tahap 3" loading="lazy">
+            </button>
+            <button class="collage-photo" data-full="assets/gallery-2d.jpg">
+              <img src="cuci.png" alt="Proses pencucian pakaian - tahap 4" loading="lazy">
+            </button>
+          </div>
           <span class="gallery-caption">Proses Pencucian</span>
+        </div>
+        <button class="gallery-item" data-full="assets/gallery-3.jpg">
+          <img src="setrika.png" alt="Proses penyetrikaan pakaian" loading="lazy">
+          <span class="gallery-caption">proses Setrika</span>
         </button>
-        <button class="gallery-item" data-full="assets/gallery-3.jpg" style="grid-area:g3;">
-          <img src="assets/gallery-3.jpg" alt="Proses penyetrikaan pakaian" loading="lazy">
-          <span class="gallery-caption">Setrika & Finishing</span>
-        </button>
-        <button class="gallery-item" data-full="assets/gallery-4.jpg" style="grid-area:g4;">
-          <img src="assets/gallery-4.jpg" alt="Pengemasan cucian rapi" loading="lazy">
+        <button class="gallery-item" data-full="assets/gallery-4.jpg">
+          <img src="pengemasan.png" alt="Pengemasan cucian rapi" loading="lazy">
           <span class="gallery-caption">Pengemasan Rapi</span>
         </button>
-        <button class="gallery-item" data-full="assets/gallery-5.jpg" style="grid-area:g5;">
-          <img src="assets/gallery-5.jpg" alt="Layanan antar jemput laundry" loading="lazy">
+        <button class="gallery-item" data-full="assets/gallery-5.jpg">
+          <img src="antarjemput.png" alt="Layanan antar jemput laundry" loading="lazy">
           <span class="gallery-caption">Antar Jemput</span>
         </button>
       </div>
@@ -168,6 +182,43 @@
       </div>
       <div class="grid-services reveal-stagger" id="serviceGrid">
         <!-- filled by JS-friendly static markup below -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SEDIA JUGA (PPOB) ================= -->
+  <section class="section-pad addon-section" id="lainnya">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Layanan tambahan</span>
+        <h2>Sedia juga kebutuhan sehari-hari Anda</h2>
+        <p>Selagi menunggu cucian, Anda juga bisa isi pulsa, beli kuota, sampai bayar tagihan langsung di outlet kami.</p>
+      </div>
+      <div class="addon-grid reveal-stagger">
+        <div class="addon-item">
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none"><path d="M9 3h6v3H9V3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 6h10a1 1 0 011 1v13a1 1 0 01-1 1H7a1 1 0 01-1-1V7a1 1 0 011-1z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+          <span>Elpiji 3 Kg</span>
+        </div>
+        <div class="addon-item">
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none"><rect x="7" y="2" width="10" height="20" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M10 18h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+          <span>Pulsa</span>
+        </div>
+        <div class="addon-item">
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10a12 12 0 0116 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7.5 13.5a7 7 0 019 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="18" r="1.6" fill="currentColor"/></svg></div>
+          <span>Kuota Data</span>
+        </div>
+        <div class="addon-item">
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+          <span>Token PLN</span>
+        </div>
+        <div class="addon-item">
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <span>Bayar BPJS</span>
+        </div>
+        <div class="addon-item">
+          <div class="icon-tile"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.3"/></svg></div>
+          <span>Bayar Listrik</span>
+        </div>
       </div>
     </div>
   </section>
@@ -549,7 +600,8 @@
           <li><a href="#layanan">Laundry Satuan</a></li>
           <li><a href="#layanan">Laundry Express</a></li>
           <li><a href="#layanan">Cuci Sepatu</a></li>
-          <li><a href="#layanan">Cuci Bed Cover</a></li>
+          <li><a href="#layanan">Tas dan Helm</a></li>
+          <li><a href="#layanan">Karpet dan Bed Cover</a></li>
           <li><a href="#layanan">Antar Jemput</a></li>
         </ul>
       </div>

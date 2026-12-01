@@ -31,7 +31,7 @@
   var lightbox = document.getElementById('galleryLightbox');
   var lightboxImg = document.getElementById('lightboxImg');
   var lightboxClose = document.getElementById('lightboxClose');
-  document.querySelectorAll('#galleryGrid .gallery-item').forEach(function(item){
+  document.querySelectorAll('#galleryGrid [data-full]').forEach(function(item){
     item.addEventListener('click', function(){
       var full = item.getAttribute('data-full');
       var alt = item.querySelector('img').getAttribute('alt');
@@ -56,14 +56,14 @@
 
   // ---- Services data (grid built dynamically to keep icon markup compact) ----
   var services = [
-    {name:"Laundry Kiloan", desc:"Cuci dan lipat rapi untuk pakaian sehari-hari, dihitung per kilogram.", price:"Rp4.000/kg", icon:'<path d="M4 8h16l-1.5 11a2 2 0 01-2 1.8H7.5a2 2 0 01-2-1.8L4 8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.6"/>'},
+    {name:"Cuci kering", desc:"Cuci dan lipat rapi untuk pakaian sehari-hari, dihitung per kilogram.", price:"Rp4.000/kg", icon:'<path d="M4 8h16l-1.5 11a2 2 0 01-2 1.8H7.5a2 2 0 01-2-1.8L4 8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.6"/>'},
     {name:"Laundry Satuan", desc:"Cocok untuk item tertentu yang butuh penanganan khusus per potong.", price:"Mulai Rp15.000/item", icon:'<path d="M8 4h3l1 2 1-2h3l2 4-2 2v10H6V10L4 8l4-4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>'},
     {name:"Cuci + Setrika", desc:"Pakaian dicuci bersih lalu disetrika rapi, siap langsung dipakai.", price:"Rp6.000/kg", icon:'<path d="M4 16h13l3-3-3-7H8L4 16z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 19h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>'},
     {name:"Setrika Saja", desc:"Untuk pakaian yang sudah bersih dan hanya perlu disetrika.", price:"Rp4.000/kg", icon:'<path d="M4 16h13l3-3-3-7H8L4 16z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>'},
     {name:"Laundry Express", desc:"Proses lebih cepat untuk kebutuhan mendesak, tetap terjaga kualitasnya.", price:"Rp10.000/kg", icon:'<path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>'},
     {name:"Laundry Sepatu", desc:"Deep cleaning untuk sepatu, mengangkat noda dan bau membandel.", price:"Mulai Rp15.000/pasang", icon:'<path d="M3 17c0-2 2-3 4-3l4-4 3 2h4a3 3 0 013 3v2H3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>'},
-    {name:"Laundry Tas", desc:"Perawatan permukaan dan interior tas agar bersih tanpa merusak bahan.", price:"Mulai Rp15.000/item", icon:'<path d="M7 9V6a5 5 0 0110 0v3" stroke="currentColor" stroke-width="1.6"/><rect x="4" y="9" width="16" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/>'},
-    {name:"Laundry Karpet", desc:"Cuci karpet dan rug dengan proses yang aman untuk berbagai jenis serat.", price:"Mulai Rp10.000/m²", icon:'<rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M7 5v14M11 5v14M15 5v14" stroke="currentColor" stroke-width="1.2"/>'}
+    {name:"Laundry Tas dan Helm", desc:"Perawatan permukaan, interior tas agar bersih tanpa merusak bahan dan cuci helm serta bisa service juga.", price:"Mulai Rp15.000/item", icon:'<path d="M7 9V6a5 5 0 0110 0v3" stroke="currentColor" stroke-width="1.6"/><rect x="4" y="9" width="16" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/>'},
+    {name:"Laundry Karpet dan Bed Cover", desc:"Cuci karpet dan Bed Cover dengan proses yang aman untuk berbagai jenis serat.", price:"Mulai Rp10.000/m²", icon:'<rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M7 5v14M11 5v14M15 5v14" stroke="currentColor" stroke-width="1.2"/>'}
   ];
   var grid = document.getElementById('serviceGrid');
   services.forEach(function(s){
